@@ -3,7 +3,7 @@
 ## Recap of Project
 
 ### Research Question
-Can Kruskal's algorithm predict the order in which cells matrue using only gene expression profiles?
+Can Kruskal's algorithm predict the order in which cells mature using only gene expression profiles?
 
 ### Algorithm
 I will use Kruskal's algorithm, a graph algorithm used to build a minimum spanning tree (MST). Cells will be grouped into clusters with similar attributes. Each cluster will be treated as a node in the tree, while edge weights will represent the distance between clusters. The root of the tree will mark the beginning of development, with paths from the root downward representing cell lineage.
