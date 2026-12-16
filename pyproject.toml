@@ -1,7 +1,7 @@
 [project]
 name = "binf6251"
 version = "0.1.0"
-description = "Add your description here"
+description = "Predict cell maturity order and lineage branches from single-cell gene expression with Kruskal's minimum spanning tree"
 requires-python = ">=3.11"
 dependencies = [
     "matplotlib>=3.11.2",
@@ -17,6 +17,7 @@ generate-prototype = "scripts.get_data:prototype_main"
 download-paul15 = "scripts.get_data:paul15_main"
 preprocess = "scripts.preprocess:main"
 kruskal = "src.main:main"
+benchmarks = "scripts.run_benchmarks:main"
 
 [build-system]
 requires = ["hatchling"]
@@ -27,5 +28,8 @@ packages = ["scripts", "src"]
 
 [dependency-groups]
 dev = [
+    "ipykernel>=7.4.0",
+    "nbconvert>=7.18.0",
     "pytest>=9.2.0",
+    "scipy>=1.17.1",
 ]
